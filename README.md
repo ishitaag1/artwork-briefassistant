@@ -2,7 +2,7 @@
 
 ### Artwork change request to revision brief
 
-[![tests](https://github.com/ishitaag1/artwork-brief-assistant/actions/workflows/tests.yml/badge.svg)](https://github.com/ishitaag1/artwork-brief-assistant/actions/workflows/tests.yml)
+[![tests](https://github.com/ishitaag1/artwork-briefassistant/actions/workflows/tests.yml/badge.svg)](https://github.com/ishitaag1/artwork-briefassistant/actions/workflows/tests.yml)
 
 An assistant that reads a product team's everyday-language email **and the pack
 artwork itself**, works out everything on the pack that has to change — including
@@ -314,8 +314,8 @@ then position before export, so three runs produce byte-identical tables
 Tested from a fresh clone.
 
 ```bash
-git clone https://github.com/ishitaag1/artwork-brief-assistant.git
-cd artwork-brief-assistant
+git clone https://github.com/ishitaag1/artwork-briefassistant.git
+cd artwork-briefassistant
 
 python -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
